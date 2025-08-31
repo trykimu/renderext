@@ -1,0 +1,21 @@
+{
+  "private": true,
+  "name": "renderext",
+  "description": "A Browser Extension to render Remotion Projects locally without a Server or CLI",
+  "version": "0.0.1",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "email": "hi@trykimu.com",
+    "url": "https://trykimu.com"
+  },
+  "scripts": {
+    "dev": "extension dev",
+    "start": "extension start",
+    "build": "extension build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "extension": "^2.1.3"
+  }
+}

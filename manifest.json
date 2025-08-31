@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/chrome-manifest.json",
+  "manifest_version": 3,
+  "version": "0.0.1",
+  "name": "renderext",
+  "description": "A Browser Extension to render Remotion Projects locally without a Server or CLI",
+  "icons": {
+    "1024": "images/extension_1024.png",
+    "512": "images/extension_512.png",
+    "256": "images/extension_256.png",
+    "128": "images/extension_128.png"
+  },
+  "author": "Kimu",
+  "url": "https://trykimu.com"
+}
